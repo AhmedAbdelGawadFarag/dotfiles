@@ -135,4 +135,3 @@ vmap <leader>fg <Action>(FindInPath)
 " Search for a file in in the project.
 nmap <leader>ff <Action>(SearchEverywhere)
 vmap <leader>ff <Action>(SearchEverywhere)
-map <leader>ff <Action>(SearchEverywhere)
