@@ -37,6 +37,6 @@
   "extensions.experimental.affinity": {
     "asvetliakov.vscode-neovim": 1,
   },
-  "vscode-neovim.neovimInitVimPaths.win32": "C:\\Users\\z004sjvn\\AppData\\Local\\nvim\\init.lua",
+  "vscode-neovim.neovimInitVimPaths.win32": "C:\\Users\\far\\AppData\\Local\\nvim\\init.lua",
 }
 
