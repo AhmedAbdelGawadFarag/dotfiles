@@ -49,5 +49,15 @@
     "command": "workbench.action.closeActiveEditor",
     "when": "neovim.mode == 'normal' && editorTextFocus",
   },
+  {
+    "key": "space b h",
+    "command": "workbench.action.moveEditorLeftInGroup",
+    "when": "neovim.mode == 'normal' && editorTextFocus",
+  },
+  {
+    "key": "space b l",
+    "command": "workbench.action.moveEditorRightInGroup",
+    "when": "neovim.mode == 'normal' && editorTextFocus",
+  },
 ]
 
